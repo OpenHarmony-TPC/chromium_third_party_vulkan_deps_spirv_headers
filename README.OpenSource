@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "SPIRV-Headers",
+        "License": "MIT",
+        "License File": "LICENSE",
+        "Version Number": "b824a462d4256d720bebb40e78b9eb8f78bbb305",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/KhronosGroup/SPIRV-Headers@b824a462d4256d720bebb40e78b9eb8f78bbb305",
+        "Description": "第三方软件spirv-headers，SPIR-V Registry头文件"
+    }
+]
